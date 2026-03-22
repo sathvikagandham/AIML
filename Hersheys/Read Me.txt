@@ -1,0 +1,8 @@
+Green Sheets Survey Data
+
+Gondola (Rack) Ft <20ft is assumed to be 16' and >36ft is assumed to be 36'
+
+KPI  = Hershey Base Sales per 1000$ ACV  per 1000 Store sq.ft.
+
+Top 10 Banners based on Total $ ACV
+
